@@ -1,34 +1,73 @@
-# Node
+```gitignore
+# Dependencies
 node_modules/
 
-# Next
-.next/
-out/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.ENV.*
+.python-version
 
-# Local env files
-.env.local
-.env.*.local
+# Build outputs
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Environment variables
 .env
+.env.local
+.env.*
 
-# Log files
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# Editor directories and files
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+
+# OS
 .DS_Store
+Thumbs.db
 
-# TypeScript
-*.tsbuildinfo
+# Testing
+.coverage
+htmlcov/
+.coverage.*
+.cache/
+.pytest_cache/
+.mypy_cache/
 
-# Coverage
-coverage/
+# Distribution / packaging
+*.tar.gz
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
 
-# MacOS
-.DS_Store
+# Jupyter Notebook
+.ipynb_checkpoints
 
-# Temp
-dist/
+# Coverage reports
+coverage.xml
+*.cover
+
+# Temporary files
+*.tmp
+*.temp
+```
+
+Wait, let me reconsider. The only modified file is `src/app/page.tsx` which is a TypeScript React component. Looking at the original example format, I should only include entries that are actually relevant to the detected changes. Since there are no build artifacts, dependencies, or temporary files in the changes, and only a source code file was modified, the .gitignore should remain empty.
+
+```gitignore
+
+```
